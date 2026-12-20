@@ -1,298 +1,261 @@
-# 19AI304-Fundamentals-of-C-Programming-2025-Odd-M1
-# IAPR-1- Module 1 - FoC
-## 1. Implementation of basic C programs using Literals,Consonants, Variables, Data types.
-## 2. Implementation of different categories of operators.
-# Ex.No:1
-  Build a C program to demonstrate the usage of different types of literals: integer, float, character, and string.  
 
-# Aim:
-To build a C program that prints integer, float,character, and string literals on the console using the printf() function.
-# Algorithm:
-### Step 1:
-  Start
-### Step 2: 
-  Include the standard input-output library: #include<stdio.h>.
-### Step 3: 
-  Inside the main() function, use printf() to display each literal along with its size in bytes using sizeof() :
-  
-   3.1 Integer literal (e.g., 10) using `%d`
-   
-   3.2 Float literal (e.g., 3.14) using `%f`
-   
-   3.3 Character literal (e.g., 'A') using `%c`
-   
-   3.4 String literal (e.g., "Hello C") using `%s`
-   
-### Step 4: 
-   Stop
-# Program:
-```
+# EX-01-Datatypes-Operators
+## AIM:
+Write a C program to read 3 characters one by one and print the characters in a reverse order.
+
+## ALGORITHM:
+1.	Declare three character variables to store the input characters.
+2.	Use the scanf function to read the characters one by one from the user.
+3.	Print the characters in reverse order using the printf function.
+4.	End the program.
+
+## PROGRAM:
 #include <stdio.h>
 
 int main()
 {
-    int a = 10;
-    float b = 3.14;
-    double c = 25.6789;
-    char d = 'A';
+    char a, b, c;
 
-    printf("Integer value = %d\n", a);
-    printf("Float value = %f\n", b);
-    printf("Double value = %lf\n", c);
-    printf("Character value = %c\n", d);
+    printf("Enter three characters: ");
+    if (scanf(" %c %c %c", &a, &b, &c) != 3)
+        return 1;
+
+    printf("Reverse order = %c%c%c\n", c, b, a);
 
     return 0;
 }
-```
-# Output:
 
-<img width="490" height="152" alt="image" src="https://github.com/user-attachments/assets/4f2a5a4a-5326-44d8-9bce-4452ee96a6d5" />
+## OUTPUT:
 
-# Result: 
-Thus, the program was implemented and executed successfully, and the required output was obtained.
+Enter three characters: A B C
+Reverse order = CBA
 
 
-# 19AI304-Fundamentals-of-C-Programming-2025-Odd
-# IAPR-1- Module 1 - FoC
-# Ex.No:2
-  Build a C program to display the value of a macro constant and a constant variable.
-# Aim:
-  To build a C program that demonstrates the use of macro constants and constant variables.
-# Algorithm:
-### Step 1:
-  Start  
-### Step 2: 
-  Include the standard input-output library: #include<stdio.h>.
-### Step 3: 
-  Define a macro constant `PI` with value `3.14159` using `#define`.
-### Step 4: 
-   Inside `main()`:
-   
-   4.1 Declare a constant integer variable `DAYS`
-   
-   4.2 Initialize it with the value `7`
-   
-### Step 5:  
-  Use `printf()` to display the values of `PI` and `DAYS`.     
-### Step 6:  
-  Stop
-# Program:
-```
-#include <stdio.h>
-
-#define PI 3.14159
-
-int main()
-{
-    const int DAYS = 7;
-
-    printf("Value of PI = %f\n", PI);
-    printf("Value of DAYS = %d\n", DAYS);
-
-    return 0;
-}
-```
-# Output:
-
-<img width="462" height="97" alt="image" src="https://github.com/user-attachments/assets/46b1d658-c11b-4887-b756-8909976eac17" />
-
-# Result: 
-Thus, the program was implemented and executed successfully, and the required output was obtained.
 
 
-# 19AI304-Fundamentals-of-C-Programming-2025-Odd
-# IAPR-1- Module 1 - FoC
-# Ex.No:3
-  Build a C program to demonstrate the use of different data types such as int, float, double, and char, and display their values using printf().
-# Aim:
-  To build a C program that declares variables of various data types—integer, float, double, and character—initializes them, and prints their values on the screen.
-# Algorithm:
-### Step 1:
-  Start
-### Step 2: 
-  Include the standard input-output library: #include<stdio.h>.
-### Step 3: 
-  Inside main(), declare and initialize variables of types int, float, double, and char.
-### Step 4: 
-   Display their values using printf().
-### Step 5:    
-   Stop
-# Program:
-```
+
+
+
+
+
+
+
+
+
+
+
+## RESULT:
+Thus the program to read 3 characters one by one and print the characters in a reverse order has been executed successfully.
+
+
+# EX-02- Conditional-Statements
+## AIM:
+Write a C program to read A values and check whether A is positive number or not.
+
+# ALGORITHM:
+1.	Declare a variable to store the input value A.
+2.	Use the scanf function to read the value of A from the user.
+3.	Check if the value of A is greater than zero.
+4.	If A is greater than zero, print a message indicating that it's a positive number. 
+5.	Otherwise, print a message indicating that it's not a positive number.
+6.End the program.
+
+# PROGRAM:
 #include <stdio.h>
 
 int main()
 {
-    int a = 10;
-    float b = 3.14;
-    double c = 25.6789;
-    char d = 'A';
+    int A;
 
-    printf("Integer value = %d\n", a);
-    printf("Float value = %f\n", b);
-    printf("Double value = %lf\n", c);
-    printf("Character value = %c\n", d);
+    printf("Enter a number: ");
+    scanf("%d", &A);
 
-    return 0;
-}
-```
-# Output:
-
-<img width="321" height="143" alt="image" src="https://github.com/user-attachments/assets/5015fee7-da9a-423a-8e53-35ece9cf9bf5" />
-
-# Result: 
-
-# 19AI304-Fundamentals-of-C-Programming-2025-Odd
-# IAPR-1- Module 1 - FoC
-# Ex.No:4
-  Build a C program to perform arithmetic and bitwise operations on two integers entered by the user. The program should display: Arithmetic operations: addition, subtraction, multiplication, division, and remainder. Bitwise operations: AND, OR, XOR, left shift, right shift, and NOT.
-# Aim:
-  To build a C program that takes two integers as input and demonstrates the arithmetic and bitwise operations, displaying the results of each operation.
-# Algorithm:
-### Step 1:
-  Start
-### Step 2: 
-  Include the standard input-output library: #include<stdio.h>.
-### Step 3: 
-  Declare two integer variables a and b.
-### Step 4: 
-   Prompt the user to enter two integers and read the input using scanf().
-### Step 5:    
-   Perform arithmetic operations on a and b:
-   #### Sum (a + b)
-   #### Difference (a - b)
-   #### Product (a * b)
-   #### Quotient (a / b)
-   #### Remainder (a % b)
-### Step 6: 
-  Perform bitwise operations on a and b:
-  #### AND (a &amp; b)
-  #### OR (a | b)
-  #### XOR (a ^ b)
-  #### Left shift (a << b)
-  #### Right shift (a >> b)
-  #### Bitwise NOT of a (~a) and b (~b)
-### Step 7:   
-  Display the results of all operations using printf().
-### Step 8:   
-  Stop
-# Program:
-```
-#include <stdio.h>
-
-int main()
-{
-    int a, b;
-
-    printf("Enter two integers: ");
-    scanf("%d %d", &a, &b);
-
-    printf("\nArithmetic Operations\n");
-    printf("Addition = %d\n", a + b);
-    printf("Subtraction = %d\n", a - b);
-    printf("Multiplication = %d\n", a * b);
-
-    if (b != 0)
-    {
-        printf("Division = %d\n", a / b);
-        printf("Remainder = %d\n", a % b);
-    }
+    if (A > 0)
+        printf("A is a positive number\n");
     else
-    {
-        printf("Division and remainder are not possible\n");
-    }
-
-    printf("\nBitwise Operations\n");
-    printf("AND = %d\n", a & b);
-    printf("OR = %d\n", a | b);
-    printf("XOR = %d\n", a ^ b);
-    printf("Left Shift = %d\n", a << b);
-    printf("Right Shift = %d\n", a >> b);
-    printf("NOT of a = %d\n", ~a);
-    printf("NOT of b = %d\n", ~b);
+        printf("A is not a positive number\n");
 
     return 0;
 }
-```
-# Output:
-
-<img width="742" height="480" alt="image" src="https://github.com/user-attachments/assets/c6e7c6a7-2d7c-4baf-8641-13c4e9fbb93d" />
-
-# Result: 
-Thus, the program was implemented and executed successfully, and the required output was obtained.
+# OUTPUT:
 
 
-# 19AI304-Fundamentals-of-C-Programming-2025-Odd
-# IAPR-1- Module 1 - FoC
-# Ex.No:5
-  Develop a C program to check whether a given character is a vowel, consonant, digit, or special symbol using the ternary operator.
-# Aim:
-  To develop and implement a C program that classifies a character as a vowel, consonant, digit, or special symbol using the ternary operator.
-# Algorithm:
-### Step 1:
-  Start
-### Step 2: 
-  Include the standard input-output library: #include<stdio.h>.
-### Step 3: 
-  Input a character ch from the user.
-### Step 4: 
-   Check if ch is a digit ('0' to '9').
-   
-   If true → Print "Digit" → Go to Step 8.
-   
-   If false → Go to Step 5.
-   
-### Step 5:    
-   Check if ch is an alphabet letter ('A' - 'Z' or 'a' – 'z').
-   
-   If true → Go to Step 6.
-   
-   If false → Go to Step 7.
-   
-### Step 6: 
-   Check if ch is a vowel (a, e, i, o, u or A, E, I, O, U).
-   
-   If true → Print "Vowel" → Go to Step 8.
-   
-   If false → Print "Consonant" → Go to Step 8.
-   
-### Step 7:   
-   Print "Special Symbol".
-### Step 8:   
-  Stop
-# Program:
-```
+Enter a number: 10
+A is a positive number
+Enter a number: -5
+A is not a positive number
+
+
+
+
+
+
+
+
+
+# RESULT:
+Thus the program to read A values and check whether A is positive number or not has been executed successfully.
+ 
+ 
+ 
+
+
+# EX-03- Operators-Expressions
+## AIM:
+Write a program to find minimum between two fraction numbers using conditional operator or ternary operator.
+
+## ALGORITHM:
+1.	Declare variables to store the two fraction numbers and the result.
+2.	Use the printf function to prompt the user to enter the first fraction number (numerator and denominator separately).
+3.	Use the scanf function to read the numerator and denominator of the first fraction.
+4.	Repeat steps 2 and 3 to get the second fraction from the user.
+5.	Calculate the decimal values of both fractions by dividing the numerators by the denominators.
+6.	Use the conditional (ternary) operator to compare the decimal values and store the minimum value in the result variable.
+7.	Print the minimum value.
+
+## PROGRAM:
 #include <stdio.h>
 
 int main()
 {
-    char ch;
+    float a, b, min;
 
-    printf("Enter a character: ");
-    scanf(" %c", &ch);
+    printf("Enter two fractional numbers: ");
+    scanf("%f %f", &a, &b);
 
-    (ch >= '0' && ch <= '9') ?
-        printf("Digit") :
+    min = (a < b) ? a : b;
 
-    ((ch >= 'A' && ch <= 'Z') ||
-     (ch >= 'a' && ch <= 'z')) ?
-
-        ((ch == 'a' || ch == 'e' || ch == 'i' ||
-          ch == 'o' || ch == 'u' ||
-          ch == 'A' || ch == 'E' || ch == 'I' ||
-          ch == 'O' || ch == 'U') ?
-          printf("Vowel") : printf("Consonant")) :
-
-        printf("Special Symbol");
+    printf("Minimum = %.2f\n", min);
 
     return 0;
 }
-```
-# Output:
 
-<img width="365" height="75" alt="image" src="https://github.com/user-attachments/assets/565d3ebc-6b79-4ed5-b5d1-b3e7609f167f" />
+## OUTPUT:
 
-# Result: 
-Thus, the program was implemented and executed successfully, and the required output was obtained.
 
+Enter two fractional numbers: 5.25 3.50
+Minimum = 3.50
+
+
+
+
+
+
+## RESULT:
+Thus the program to find minimum between two fraction numbers using conditional operator or ternary operator has been executed successfully.
+
+
+
+
+# EX-04- Using Conditional Statements
+
+## AIM:
+Write a C program to check whether the input value is equal to 1 using simple if statement
+
+## ALGORITHM:
+1.	Declare a variable to store the input value.
+2.	Use the scanf function to read the input value from the user.
+3.	Use an if statement to check if the input value is equal to 1.
+4.	If the condition in the if statement is true, print a message indicating that the input value is equal to 1.
+5.	Otherwise, print a message indicating that it's not equal to 1.
+6.	End the program.
+
+## PROGRAM:
+#include <stdio.h>
+
+int main()
+{
+    int a;
+
+    printf("Enter a value: ");
+    if (scanf("%d", &a) != 1)
+        return 1;
+
+    if (a == 1)
+    {
+        printf("The value is equal to 1\n");
+    }
+
+    return 0;
+}
+## OUTPUT:
+
+Enter a value: 1
+The value is equal to 1
+
+
+
+
+
+
+
+	
+
+## RESULT:
+Thus the program to check whether the input value is equal to 1 using simple if statement has been executed successfully
+
+
+
+# EX-05- Calculating Total, Percentage, And Division Using Conditional Statements 
+## AIM:
+To write a C program that reads marks of three subjects, calculates the total and percentage, and then determines the division (First, Second, Pass, or Fail) based on the percentage and minimum marks criteria.
+## ALGORITHM:
+1.	Start
+2.	Declare integer variables m1, m2, m3 for marks, and float variables tot, per.
+3.	Input the marks for three subjects.
+4.	Calculate total marks: tot = m1 + m2 + m3
+5.	Calculate percentage: per = tot / 3
+6.	Display total and percentage.
+7.	Check if all marks are greater than or equal to 40:
+8.	If yes:
+a.	If percentage >= 60: Print “Division = First”
+b.	Else if percentage >= 48: Print “Division = Second”
+c.	Else if percentage >= 36: Print “Division = Pass”
+9.	Else: Print “Division = Fail”
+10.	End
+## PROGRAM:
+#include <stdio.h>
+
+int main()
+{
+    float m1, m2, m3, total, percentage;
+
+    printf("Enter marks in three subjects: ");
+    if (scanf("%f %f %f", &m1, &m2, &m3) != 3)
+        return 1;
+
+    if (!(m1 >= 0 && m1 <= 100 &&
+          m2 >= 0 && m2 <= 100 &&
+          m3 >= 0 && m3 <= 100))
+    {
+        printf("Invalid marks\n");
+        return 1;
+    }
+
+    total = m1 + m2 + m3;
+    percentage = (total / 300) * 100;
+
+    printf("Total = %.2f / 300\n", total);
+    printf("Percentage = %.2f%%\n", percentage);
+
+    if (m1 < 33 || m2 < 33 || m3 < 33)
+        printf("Fail\n");
+    else if (percentage >= 60)
+        printf("First Division\n");
+    else if (percentage >= 45)
+        printf("Second Division\n");
+    else if (percentage >= 33)
+        printf("Pass Division\n");
+    else
+        printf("Fail\n");
+
+    return 0;
+}
+## OUTPUT:
+Enter marks in three subjects: 70 65 75
+Total = 210.00 / 300
+Percentage = 70.00%
+First Division
+## RESULT:
+The program successfully takes three subject marks, calculates the total and percentage, and correctly determines the division based on predefined grading logic.
 
