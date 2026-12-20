@@ -74,7 +74,7 @@ int main()
         printf("A is a positive number\n");
     else
         printf("A is not a positive number\n");
-
+		
     return 0;
 }
 # OUTPUT:
