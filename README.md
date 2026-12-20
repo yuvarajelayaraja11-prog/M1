@@ -1,8 +1,8 @@
 # EX-01-Datatypes-Operators
 
-## NAME:B.SAM JOEL JOSHUA
+## NAME: YUVARAJU E
 
-## REGISTER NO: 212225230242
+## REGISTER NO: 25011876 [ 212226060373
 
 ## AIM:
 Write a C program to read 3 characters one by one and print the characters in a reverse order.
