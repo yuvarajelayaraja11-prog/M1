@@ -1,8 +1,8 @@
 # EX-01-Datatypes-Operators
 
-## NAME: R . NITHISH AADITIYAA
+## NAME: YUVARAJ E
 
-## REGISTER NO: 25011876 [ 212225040287 ]
+## REGISTER NO: 212226060373
 
 ## AIM:
 Write a C program to read 3 characters one by one and print the characters in a reverse order.
